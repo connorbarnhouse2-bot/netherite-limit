@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "netherite-limit",
+	"version": "${version}",
+	"name": "Netherite Limit",
+	"description": "Only one set of netherite armor and tools can be crafted per server.",
+	"authors": [],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.netheritelimit.NetheriteLimit"]
+	},
+	"mixins": ["netherite-limit.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
